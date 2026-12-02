@@ -109,9 +109,9 @@ const SITE_URL = "https://shruthiaragonda.com";
 // Browser-tab text, next to the favicon.
 const TAB_TITLE = "Shruthi's Portfolio";
 // Social cards keep the fuller line.
-const SITE_TITLE = "Shruthi: Multidisciplinary Design Engineer";
+const SITE_TITLE = "Shruthi: Product Designer";
 const SITE_DESCRIPTION =
-  "A multidisciplinary design engineer building new ways for people to interact with technology, from AI to the physical world.";
+  "A product designer building new ways for people to interact with technology, from AI to the physical world.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -137,7 +137,7 @@ export const metadata: Metadata = {
         url: "/og-image.jpeg",
         width: 1066,
         height: 1600,
-        alt: "Shruthi: Multidisciplinary Design Engineer",
+        alt: "Shruthi: Product Designer",
       },
     ],
   },

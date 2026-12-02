@@ -463,11 +463,11 @@ export function TempleCaseStudy() {
             <Body className="mt-4">
               I&rsquo;m happy to chat more about my process over a call. Reach out to me at{" "}
               <a
-                href="mailto:shrutybrahmananda@gmail.com"
+                href="mailto:shruthiarago@gmail.com"
                 data-cursor-label="say hello"
                 className="underline decoration-1 underline-offset-4 transition-colors hover:text-[var(--accent)]"
               >
-                shrutybrahmananda@gmail.com
+                shruthiarago@gmail.com
               </a>
             </Body>
           </Reveal>
